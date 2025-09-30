@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://bs7qc4tbm2q1s"]
+
+[ext_resource type="Script" uid="uid://d0gt5bjmyqknj" path="res://pumpkin.gd" id="1_f42hk"]
+[ext_resource type="Texture2D" uid="uid://c76s702qu2j4m" path="res://icon.svg" id="1_fy8b1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f42hk"]
+size = Vector2(34, 35)
+
+[node name="RigidBody2D" type="RigidBody2D"]
+modulate = Color(1, 0.56078434, 0, 1)
+contact_monitor = true
+max_contacts_reported = 1
+script = ExtResource("1_f42hk")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("1_fy8b1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-1, 0.5)
+shape = SubResource("RectangleShape2D_f42hk")
